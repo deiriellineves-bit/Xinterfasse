@@ -5,3 +5,57 @@ let modal = document.querySelector("modal-fundo");
 
 btnAjuda.addEventListener("click", abreModal);
 btnFechar.addEventListener("click", fecharModal);
+
+function abreModal(){
+modal.style.display = "block";
+}
+function fecharModal(){
+modal.style.display = "none";
+}
+
+// TAMANHO DE FONTES
+let tamanhoFonteAtual = 16;
+const valorAdicionado = 2;
+const valorSubtraido = 2;
+
+let bntAumentaFonte = document.getElementByld("bntAumentaTexto");
+let bntDiminuiFonte = document.getElementByld("bntDiminuiFonte");
+
+bntAumentaFonte.addEventListener("click", aumentaFonte);
+bntDiminuiFonte.addEventListener("click", diminuiFonte);
+
+function aumentaFonte(){
+tamanhoFonteAtual = tamanhoFonteAtual + valorAdicionado;
+document.documentElement.style.fontSize = `${tamanhoFonteAtual}px`;
+}
+
+function diminuiFonte(){
+tamanhoFonteAtual = tamanhoFonteAtual - valorSubtraido;
+document.documentElement.style.fontSie = `${tamanhoFonteAtual}px`;
+}
+
+// LEITURA DE TELA
+let lendo = false;
+let bntLeitura = document.querySelector(".botao-leitura");
+bntLeitura.addEventListener("click, lerEmVozAlta");
+function lerEmVozAlta(){
+}
+
+//se já está lendo
+if(lendo == true){
+}
+
+//se estiver pausado
+if(speechSynthesis.pausado == true){
+//continua de onde parou
+speechSynthesis.resume();
+} else{
+//pausa
+seepchSynthesis.pause();
+}
+return;
+
+let conteudo = document.querySelector("main");
+
+
+
