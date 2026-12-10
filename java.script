@@ -56,6 +56,19 @@ seepchSynthesis.pause();
 return;
 
 let conteudo = document.querySelector("main");
+let texto = conteudo.innerText;
 
+let fala = new SpeecheSynthesisUtterance(texto);
 
+fala.lang = "pt-BR";
+fala.onend = finalizarLeitura;
 
+leno = true
+
+speechSynthesis.cancel();
+speechSynthesis.speak(fala);
+{
+
+function finalizarLeitura()
+lendo = false;
+}
